@@ -1,10 +1,4 @@
-# secret_key = git is not taking api key as it is secret key therefore modifying as per requirement
-l = ["sk-proj-7NOJPS3CfHPvWd_VETBamo99QGHzrck", "-dujUdGcnIJAyln2mJJi4qYWsr7jgHG2q1whoyiydQzT3BlbkF","JnCpUrP1-6O_UQYYl_D8vwea8Zl8tJLds79fSROJ_eoESBVKg4g_PcFQbaO3S","tfBN-bPhNuza0A"]
-
-secret_key = "".join(l)
-
-
-key  =secret_key
+key = "api key original goes here"
 
 from openai import OpenAI
 client = OpenAI(api_key=key)
