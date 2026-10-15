@@ -1,0 +1,4 @@
+This is a file content
+which is written by python file code
+we used multiline string
+========= this line is appended========= this line is appended

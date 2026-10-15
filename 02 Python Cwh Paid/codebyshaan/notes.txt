@@ -1,0 +1,2 @@
+Learning python is fun!
+task from ex 1.1 in problem set 8
